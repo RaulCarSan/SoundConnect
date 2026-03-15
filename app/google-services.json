@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "699778273950",
+    "firebase_url": "https://soundconnect-ecc16-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "soundconnect-ecc16",
+    "storage_bucket": "soundconnect-ecc16.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:699778273950:android:3284511f1f1c14ca85618f",
+        "android_client_info": {
+          "package_name": "com.example.firebase"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "699778273950-0vt6u173hs0lnjn42hohqdkeoev3j9t7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.firebase",
+            "certificate_hash": "b4aaad8441a108da8b628069c1030952ba36b2f3"
+          }
+        },
+        {
+          "client_id": "699778273950-kok70qbe5g77lvqkc751607esvie45vq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgX1ijp_iwq3xoxilb2q58P0sT4UjI1nw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "699778273950-kok70qbe5g77lvqkc751607esvie45vq.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
